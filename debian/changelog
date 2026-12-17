@@ -1,8 +1,11 @@
 tinycompress (1.2.16-1qli2~) UNRELEASED; urgency=medium
 
-  * Unreleased changes
+  * d/control: test-dep on pkgconf (instead of pkg-config).
+  * d/rules: Load compress plugins from /usr/lib/<triplet>/tinycompress-lib/
+    instead of the public libdir. They are dlopen()ed modules, not libraries
+    to link against.
 
- -- Debusine Action Bot <noreply@bot.invalid>  Tue, 08 Sep 2026 14:11:20 +0000
+ -- Lukas Märdian <lukas.maerdian@oss.qualcomm.com>  Thu, 17 Dec 2026 10:05:40 +0100
 
 tinycompress (1.2.16-1qli1) forky; urgency=medium
 
