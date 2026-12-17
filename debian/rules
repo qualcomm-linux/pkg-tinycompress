@@ -1,7 +1,10 @@
 #!/usr/bin/make -f
 
 export DEB_BUILD_MAINT_OPTIONS = hardening=+all
-export DEB_CFLAGS_MAINT_APPEND = -DTINYCOMPRESS_PLUGIN_DIR=\"/usr/lib/${DEB_HOST_MULTIARCH}/\"
+# Load compress plugins from a private, multiarch-qualified directory rather
+# than the public libdir. Upstream's default is /usr/lib/tinycompress-lib/.
+# The trailing slash is required.
+export DEB_CFLAGS_MAINT_APPEND = -DTINYCOMPRESS_PLUGIN_DIR=\"/usr/lib/${DEB_HOST_MULTIARCH}/tinycompress-lib/\"
 
 %:
 	dh $@
