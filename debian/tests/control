@@ -1,5 +1,5 @@
 Tests: pkg-config
-Depends: @, libtinycompress-dev, build-essential, pkg-config
+Depends: @, libtinycompress-dev, build-essential, pkgconf
 
 Tests: smoke
 Depends: @
