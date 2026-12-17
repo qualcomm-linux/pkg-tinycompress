@@ -1,8 +1,8 @@
 tinycompress (1.2.16-1qli2~bpo13+1~) UNRELEASED; urgency=medium
 
-  * Unreleased changes
+  * Rebuild for trixie.
 
- -- Debusine Action Bot <noreply@bot.invalid>  Tue, 08 Sep 2026 14:21:54 +0000
+ -- Lukas Märdian <lukas.maerdian@oss.qualcomm.com>  Thu, 17 Dec 2026 10:26:34 +0100
 
 tinycompress (1.2.16-1qli2) forky; urgency=medium
 
